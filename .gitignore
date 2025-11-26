@@ -1,0 +1,11 @@
+node_modules
+.next
+dist
+.turbo
+coverage
+.env
+.DS_Store
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+
